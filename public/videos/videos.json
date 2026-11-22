@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-20T07:24:12.950Z",
+  "updatedAt": "2026-11-22T06:57:55.700Z",
   "videos": [
+    {
+      "id": "bili-BV1xGyaz8E5X",
+      "source": "Bilibili",
+      "date": "2026-11-21T09:56:42.000Z",
+      "title": "真人拿播报",
+      "url": "https://www.bilibili.com/video/BV1xGyaz8E5X",
+      "duration": 166,
+      "thumbnail": "/videos/thumbs/bili-BV1xGyaz8E5X.jpg"
+    },
     {
       "id": "bili-BV1RrsY6SEUc",
       "source": "Bilibili",
