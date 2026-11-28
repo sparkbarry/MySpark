@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-22T06:57:55.700Z",
+  "updatedAt": "2026-11-28T07:56:31.680Z",
   "videos": [
     {
       "id": "bili-BV1xGyaz8E5X",
@@ -35,15 +35,6 @@
       "url": "https://www.bilibili.com/video/BV1UYxK6NE6u",
       "duration": 150,
       "thumbnail": "/videos/thumbs/bili-BV1UYxK6NE6u.jpg"
-    },
-    {
-      "id": "bili-BV1kKHV6wE8E",
-      "source": "Bilibili",
-      "date": "2026-10-25T06:03:07.000Z",
-      "title": "[プロセカ] アイリッド MASTER 29 AP",
-      "url": "https://www.bilibili.com/video/BV1kKHV6wE8E",
-      "duration": 149,
-      "thumbnail": "/videos/thumbs/bili-BV1kKHV6wE8E.jpg"
     },
     {
       "id": "bili-BV1k3nC6jEDe",
