@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-09T11:34:42.925Z",
+  "updatedAt": "2026-12-11T15:16:27.123Z",
   "videos": [
+    {
+      "id": "bili-BV11sCnzZEzM",
+      "source": "Bilibili",
+      "date": "2026-12-10T18:18:04.000Z",
+      "title": "[太鼓达人] 弩蚊怒夏 73可 全连",
+      "url": "https://www.bilibili.com/video/BV11sCnzZEzM",
+      "duration": 164,
+      "thumbnail": "/videos/thumbs/bili-BV11sCnzZEzM.jpg"
+    },
     {
       "id": "bili-BV1jPCFzXEhj",
       "source": "Bilibili",
@@ -18,24 +27,6 @@
       "url": "https://www.bilibili.com/video/BV1ja1SzeEsk",
       "duration": 44,
       "thumbnail": "/videos/thumbs/bili-BV1ja1SzeEsk.jpg"
-    },
-    {
-      "id": "bili-BV1xGyaz8E5X",
-      "source": "Bilibili",
-      "date": "2026-11-21T09:56:42.000Z",
-      "title": "真人拿播报",
-      "url": "https://www.bilibili.com/video/BV1xGyaz8E5X",
-      "duration": 166,
-      "thumbnail": "/videos/thumbs/bili-BV1xGyaz8E5X.jpg"
-    },
-    {
-      "id": "bili-BV1RrsY6SEUc",
-      "source": "Bilibili",
-      "date": "2026-11-19T22:02:20.000Z",
-      "title": "真人不漏怪",
-      "url": "https://www.bilibili.com/video/BV1RrsY6SEUc",
-      "duration": 165,
-      "thumbnail": "/videos/thumbs/bili-BV1RrsY6SEUc.jpg"
     },
     {
       "id": "yt-yVDu87CGuAg",
